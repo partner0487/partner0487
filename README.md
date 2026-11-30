@@ -20,33 +20,32 @@
 
 ### 作品
 
-**實驗室計畫**
-
-- <img src="https://skillicons.dev/icons?i=python" width="18" /> [**棒球打擊動作分析**](https://github.com/partner0487/Hitter-Skeleton)<br>
-  棒球打擊動作分析。用兩台相機從正面和側面同步錄影，YOLO 抓打者和球棒、ViTPose 抓骨架，分析揮棒動作和 3D 姿態。這是從學長姐那邊接手的計畫，我負責繼續開發和優化。
-
 **碩士課程**
 
 - <img src="https://skillicons.dev/icons?i=python" width="18" /> [**Applying Reinforcement Learning to 2D Precision Platformer Games**](https://github.com/partner0487/RL_Platform_Game)<br>
   自己寫的 PyGame 平台跳躍遊戲，再訓練 agent 去玩。一個讀遊戲數值的 PPO、一個只看畫面的 CNN，比較兩者的表現。
+- <img src="https://skillicons.dev/icons?i=python" width="18" /> [**文字提示的物件偵測與分割**](https://github.com/partner0487/Owl_Sam)<br>
+  輸入一段文字（例如「螺帽、墊片」），NanoOWL 找出物件的框、NanoSAM 再切出遮罩，即時顯示各零件的數量和面積。兩個模型都用 TensorRT 跑在 Jetson Orin Nano 上。
 
 **個人專案**
 
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partner0487/hoyoCalendar/main/assets/logo_black_removebg.png"><img src="https://raw.githubusercontent.com/partner0487/hoyoCalendar/main/assets/logo_white_removebg.png" width="18" /></picture> [**二遊更新日曆**](https://github.com/partner0487/hoyoCalendar)（[Demo](https://hoyo-calendar.vercel.app)）<br>
-  自動抓原神、星鐵、鳴潮等遊戲官網公告，整理成日曆，可以一鍵同步到 Google 日曆。
-- <img src="https://skillicons.dev/icons?i=python" width="18" /> [**hoyoTTS**](https://github.com/partner0487/hoyoTTS)<br>
-  用 OCR 讀遊戲劇情的文字和角色名稱，再用 AI 配音念出來。
+  自動抓原神、星鐵、鳴潮、異環的官網公告，整理成日曆看板，可以一鍵同步到 Google 日曆。
+- <img src="https://raw.githubusercontent.com/partner0487/hoyoTTS/main/assets/icon.png" width="18" /> [**hoyoTTS**](https://github.com/partner0487/hoyoTTS)<br>
+  擷取原神的遊戲畫面，用 OCR 辨識劇情對話的角色和台詞，再用本機的 GPT-SoVITS 角色語音模型念出來。
 - <img src="https://raw.githubusercontent.com/partner0487/TaskSystem/main/docs/icon.png" width="18" /> [**任務系統**](https://github.com/partner0487/TaskSystem)<br>
-  Android 待辦 App，沒做完的任務會一直掛在通知欄，拉下來就能打勾。
-- <img src="https://skillicons.dev/icons?i=python" width="18" /> [**全國雲端候診中心 自動提醒**](https://github.com/partner0487/Auto_Doctor_Checker)<br>
-  盯著線上候診系統的看診進度，快輪到自己時提醒。
+  Android 待辦 App：主線、支線、每週、每日四種任務，沒做完的任務會一直掛在通知欄，拉下來就能完成或放棄。
+- <img src="https://raw.githubusercontent.com/partner0487/Auto_Doctor_Checker/main/assets/icon.png" width="18" /> [**全國雲端候診中心 自動提醒**](https://github.com/partner0487/Auto_Doctor_Checker)<br>
+  盯著全國雲端候診中心的叫號進度，依最近的叫號速度估算還要多久，快輪到自己時響鈴、跳通知提醒。
+- <img src="https://raw.githubusercontent.com/partner0487/Auto_WuwaTappo/main/assets/icon.png" width="18" /> [**Auto Wuwa Tappo**](https://github.com/partner0487/Auto_WuwaTappo)<br>
+  自動領鳴潮桌寵 Wuwa Tappo 的寶箱：讀桌寵泡泡上的倒數，時間到就用背景點擊領取，不會動到滑鼠，玩全螢幕遊戲時也照樣領。
 
 **大學課程**
 
 - <img src="https://raw.githubusercontent.com/partner0487/ntou-auction-react/main/public/img/logo.png" width="18" /> **海大拍賣平台 NTOU Auction**（[前端](https://github.com/partner0487/ntou-auction-react) / [後端](https://github.com/partner0487/ntou-auction-java)）<br>
   給海大師生用的二手交易平台，有直購和競標兩種模式。
-- <img src="https://skillicons.dev/icons?i=kotlin" width="18" /> [**海大資工 學分計算機**](https://github.com/partner0487/NTOU-credit-calculation)<br>
-  海大資工學分計算 Android App。
+- <img src="https://raw.githubusercontent.com/partner0487/NTOU-credit-calculation/master/image/logo.png" width="18" /> [**海大資工 學分計算機**](https://github.com/partner0487/NTOU-credit-calculation)<br>
+  海大資工學分計算機 Android App：輸入姓名學號、勾選已修完的課程，就能計算學分，支援匯入匯出。
 - <img src="https://skillicons.dev/icons?i=html" width="18" /> [**崩鐵圖鑑**](https://github.com/partner0487/honkai_wiki)<br>
   星穹鐵道角色資料查詢網站。
 - <img src="https://skillicons.dev/icons?i=html" width="18" /> [**Overwatch2 最佳陣容模擬器**](https://github.com/DHugo324/Web-Programming-Project)<br>

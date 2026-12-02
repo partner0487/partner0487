@@ -16,7 +16,7 @@
 
 也寫過：
 
-<img src="https://skillicons.dev/icons?i=c,java,kotlin,dart,js,ts,react,nodejs,php,tensorflow&perline=10" height="36" />
+<img src="https://skillicons.dev/icons?i=c,cs,java,kotlin,dart,js,ts,react,nodejs,php,unity,tensorflow&perline=12" height="36" />
 
 ### 作品
 
@@ -39,6 +39,8 @@
   盯著全國雲端候診中心的叫號進度，依最近的叫號速度估算還要多久，快輪到自己時響鈴、跳通知提醒。
 - <img src="https://raw.githubusercontent.com/partner0487/Auto_WuwaTappo/main/assets/icon.png" width="18" /> [**Auto Wuwa Tappo**](https://github.com/partner0487/Auto_WuwaTappo)<br>
   自動領鳴潮桌寵 Wuwa Tappo 的寶箱：讀桌寵泡泡上的倒數，時間到就用背景點擊領取，不會動到滑鼠，玩全螢幕遊戲時也照樣領。
+- <img src="https://raw.githubusercontent.com/partner0487/Jiaobei_AR/main/Assets/Jiaobei/Icon/AppIcon.png" width="18" /> [**AR 擲筊**](https://github.com/partner0487/Jiaobei_AR)（[下載](https://github.com/partner0487/Jiaobei_AR/releases)）<br>
+  用手機鏡頭在真實的地面上擲筊：雙手捧筊、伸手、鬆手，筊杯靠真實物理落地，判斷聖筊、笑筊或陰筊。Unity 6 · AR Foundation（ARCore / ARKit）。
 
 **大學課程**
 

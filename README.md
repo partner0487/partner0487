@@ -16,7 +16,7 @@
 
 也寫過：
 
-<img src="https://skillicons.dev/icons?i=c,cs,java,kotlin,dart,js,ts,react,nodejs,php,unity,tensorflow&perline=12" height="36" />
+<img src="https://skillicons.dev/icons?i=c,cs,java,kotlin,dart,js,ts,react,nodejs,rust,php,unity,tensorflow&perline=13" height="36" />
 
 ### 作品
 
@@ -41,6 +41,9 @@
   自動領鳴潮桌寵 Wuwa Tappo 的寶箱：讀桌寵泡泡上的倒數，時間到就用背景點擊領取，不會動到滑鼠，玩全螢幕遊戲時也照樣領。
 - <img src="https://raw.githubusercontent.com/partner0487/Jiaobei_AR/main/Assets/Jiaobei/Icon/AppIcon.png" width="18" /> [**AR 擲筊**](https://github.com/partner0487/Jiaobei_AR)（[下載](https://github.com/partner0487/Jiaobei_AR/releases)）<br>
   用手機鏡頭在真實的地面上擲筊：雙手捧筊、伸手、鬆手，筊杯靠真實物理落地，判斷聖筊、笑筊或陰筊。Unity 6 · AR Foundation（ARCore / ARKit）。
+
+- <img src="https://raw.githubusercontent.com/partner0487/BeyondWatch/main/assets-src/icon/icon.png" width="18" /> [**BeyondWatch**](https://github.com/partner0487/BeyondWatch)（[網站](https://beyond-watch.vercel.app) · [下載](https://github.com/partner0487/BeyondWatch/releases/latest)）<br>
+  鬥陣特攻 2 的輔助網站和 Windows 桌面版：看官方英雄數據、依照敵我陣容和地圖推薦英雄、推薦競技要禁用的英雄，數據每天自動更新。桌面版在遊戲中按 Tab 就會辨識計分面板，把雙方陣容和地圖自動填進推薦頁。React · TypeScript · Tauri（Rust）。
 
 **大學課程**
 

@@ -26,6 +26,8 @@
   自己寫的 PyGame 平台跳躍遊戲，再訓練 agent 去玩。一個讀遊戲數值的 PPO、一個只看畫面的 CNN，比較兩者的表現。
 - <img src="https://skillicons.dev/icons?i=python" width="18" /> [**文字提示的物件偵測與分割**](https://github.com/partner0487/Owl_Sam)<br>
   輸入一段文字（例如「螺帽、墊片」），NanoOWL 找出物件的框、NanoSAM 再切出遮罩，即時顯示各零件的數量和面積。兩個模型都用 TensorRT 跑在 Jetson Orin Nano 上。
+- <img src="https://skillicons.dev/icons?i=python" width="18" /> [**產線多物件追蹤監控系統**](https://github.com/partner0487/ByteTrack_Improve)<br>
+  多物件追蹤的產線監控系統。原版 ByteTrack 在高速輸送帶上，相鄰兩幀的框幾乎不重疊，172 顆胡椒粒只數到 1 顆；加上輸送帶速度先驗和中心距離匹配後，原速到 6 倍速的計數誤差都在 1.2% 以內。偵測器可以用自己訓練的 YOLO11，也能換成只給文字提示的 OWLv2，附 Gradio 監控介面。
 
 **個人專案**
 

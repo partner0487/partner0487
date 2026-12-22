@@ -25,9 +25,9 @@
 - <img src="https://skillicons.dev/icons?i=python" width="18" /> [**Applying Reinforcement Learning to 2D Precision Platformer Games**](https://github.com/partner0487/RL_Platform_Game)<br>
   自己寫的 PyGame 平台跳躍遊戲，再訓練 agent 去玩。一個讀遊戲數值的 PPO、一個只看畫面的 CNN，比較兩者的表現。
 - <img src="https://skillicons.dev/icons?i=python" width="18" /> [**文字提示的物件偵測與分割**](https://github.com/partner0487/Owl_Sam)<br>
-  輸入一段文字（例如「螺帽、墊片」），NanoOWL 找出物件的框、NanoSAM 再切出遮罩，即時顯示各零件的數量和面積。兩個模型都用 TensorRT 跑在 Jetson Orin Nano 上。
+  輸入一段文字（例如「螺帽、墊片」），NanoOWL 找出物件的框、NanoSAM 再切出遮罩，即時顯示各零件的數量和面積。
 - <img src="https://skillicons.dev/icons?i=python" width="18" /> [**產線多物件追蹤監控系統**](https://github.com/partner0487/ByteTrack_Improve)<br>
-  多物件追蹤的產線監控系統。原版 ByteTrack 在高速輸送帶上，相鄰兩幀的框幾乎不重疊，172 顆胡椒粒只數到 1 顆；加上輸送帶速度先驗和中心距離匹配後，原速到 6 倍速的計數誤差都在 1.2% 以內。偵測器可以用自己訓練的 YOLO11，也能換成只給文字提示的 OWLv2，附 Gradio 監控介面。
+  多物件追蹤的產線監控系統。原版 ByteTrack 在高速輸送帶上，相鄰兩幀的框幾乎不重疊，172 顆胡椒粒只數到 1 顆；加上輸送帶速度先驗和中心距離匹配後，原速到 6 倍速的計數誤差都在 1.2% 以內。偵測器可以用自己訓練的 YOLO11，也能換成只給文字提示的 OWLv2，附監控介面。
 
 **個人專案**
 
@@ -42,10 +42,9 @@
 - <img src="https://raw.githubusercontent.com/partner0487/Auto_WuwaTappo/main/assets/icon.png" width="18" /> [**Auto Wuwa Tappo**](https://github.com/partner0487/Auto_WuwaTappo)<br>
   自動領鳴潮桌寵 Wuwa Tappo 的寶箱：讀桌寵泡泡上的倒數，時間到就用背景點擊領取，不會動到滑鼠，玩全螢幕遊戲時也照樣領。
 - <img src="https://raw.githubusercontent.com/partner0487/Jiaobei_AR/main/Assets/Jiaobei/Icon/AppIcon.png" width="18" /> [**AR 擲筊**](https://github.com/partner0487/Jiaobei_AR)（[下載](https://github.com/partner0487/Jiaobei_AR/releases)）<br>
-  用手機鏡頭在真實的地面上擲筊：雙手捧筊、伸手、鬆手，筊杯靠真實物理落地，判斷聖筊、笑筊或陰筊。Unity 6 · AR Foundation（ARCore / ARKit）。
-
+  用手機鏡頭在真實的地面上擲筊：雙手捧筊、伸手、鬆手，筊杯靠真實物理落地，判斷聖筊、笑筊或陰筊。
 - <img src="https://raw.githubusercontent.com/partner0487/BeyondWatch/main/assets-src/icon/icon.png" width="18" /> [**BeyondWatch**](https://github.com/partner0487/BeyondWatch)（[網站](https://beyond-watch.vercel.app) · [下載](https://github.com/partner0487/BeyondWatch/releases/latest)）<br>
-  鬥陣特攻 2 的輔助網站和 Windows 桌面版：看官方英雄數據、依照敵我陣容和地圖推薦英雄、推薦競技要禁用的英雄，數據每天自動更新。桌面版在遊戲中按 Tab 就會辨識計分面板，把雙方陣容和地圖自動填進推薦頁。React · TypeScript · Tauri（Rust）。
+  鬥陣特攻 2 的輔助網站和 Windows 桌面版：看官方英雄數據、依照敵我陣容和地圖推薦英雄、推薦競技要禁用的英雄，數據每天自動更新。桌面版在遊戲中按 Tab 就會辨識計分面板，把雙方陣容和地圖自動填進推薦頁。
 
 **大學課程**
 

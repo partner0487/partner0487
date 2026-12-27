@@ -20,6 +20,13 @@
 
 ### 作品
 
+**實驗室研究/計畫**
+
+- <img src="https://skillicons.dev/icons?i=python" width="18" /> **Hitter Skeleton**<br>
+  棒球打擊動作分析：兩台工業相機從正面和側面同步錄影，YOLO 偵測打者和球棒、ViTPose 抓骨架，分析揮棒、動作階段和 3D 姿態。從學長姐那邊接手的計畫，我負責繼續開發和優化。
+- <img src="https://skillicons.dev/icons?i=python" width="18" /> **NckuH Gait Skeleton**<br>
+  人體骨架與步態分析：從側面拍行走影片，YOLO 偵測、BoTSORT 追蹤、ViTPose 抓 26 個關節點，算出關節角度和時空、姿勢等步態指標，並和 IMU 量到的關節角度比對驗證。附操作介面，可以一次批量分析所有受試者的影片。
+
 **碩士課程**
 
 - <img src="https://skillicons.dev/icons?i=python" width="18" /> [**Applying Reinforcement Learning to 2D Precision Platformer Games**](https://github.com/partner0487/RL_Platform_Game)<br>

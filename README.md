@@ -32,7 +32,7 @@
 **個人專案**
 
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partner0487/hoyoCalendar/main/assets/logo_black_removebg.png"><img src="https://raw.githubusercontent.com/partner0487/hoyoCalendar/main/assets/logo_white_removebg.png" width="18" /></picture> [**二遊更新日曆**](https://github.com/partner0487/hoyoCalendar)（[Demo](https://hoyo-calendar.vercel.app)）<br>
-  自動抓原神、星鐵、鳴潮、異環的官網公告，整理成日曆看板，可以一鍵同步到 Google 日曆。
+  自動抓原神、星鐵、鳴潮、異環、絕區零的官網公告，整理成日曆看板，不用登入就能訂閱到 Google、Apple 或 Outlook 日曆。
 - <img src="https://raw.githubusercontent.com/partner0487/hoyoTTS/main/assets/icon.png" width="18" /> [**hoyoTTS**](https://github.com/partner0487/hoyoTTS)<br>
   擷取原神的遊戲畫面，用 OCR 辨識劇情對話的角色和台詞，再用本機的 GPT-SoVITS 角色語音模型念出來。
 - <img src="https://raw.githubusercontent.com/partner0487/TaskSystem/main/docs/icon.png" width="18" /> [**任務系統**](https://github.com/partner0487/TaskSystem)<br>
@@ -45,6 +45,8 @@
   用手機鏡頭在真實的地面上擲筊：雙手捧筊、伸手、鬆手，筊杯靠真實物理落地，判斷聖筊、笑筊或陰筊。
 - <img src="https://raw.githubusercontent.com/partner0487/BeyondWatch/main/assets-src/icon/icon.png" width="18" /> [**BeyondWatch**](https://github.com/partner0487/BeyondWatch)（[網站](https://beyond-watch.vercel.app) · [下載](https://github.com/partner0487/BeyondWatch/releases/latest)）<br>
   鬥陣特攻 2 的輔助網站和 Windows 桌面版：看官方英雄數據、依照敵我陣容和地圖推薦英雄、推薦競技要禁用的英雄，數據每天自動更新。桌面版在遊戲中按 Tab 就會辨識計分面板，把雙方陣容和地圖自動填進推薦頁。
+- <img src="https://raw.githubusercontent.com/partner0487/LOL_KillFeed_Maker/main/public/favicon.svg" width="18" /> [**LOL KillFeed Maker**](https://github.com/partner0487/LOL_KillFeed_Maker)（[網站](https://lolkillfeedmaker.vercel.app)）<br>
+  英雄聯盟的擊殺通知和擊殺公告產生器：選擊殺者、助攻和被擊殺的英雄，排好順序後播放動畫，匯出透明 PNG、WebM、MP4 或 GIF，拿去剪片、做縮圖或疊在直播上。外觀、圖示、音效和台服播報員的語音都用遊戲裡的原檔，全部在瀏覽器裡完成，不用安裝。
 
 **大學課程**
 

@@ -50,6 +50,8 @@
 
 **大學課程**
 
+- <img src="https://skillicons.dev/icons?i=python" width="18" /> **突破次元：2D 圖片變成 3D 模型**<br>
+  大學畢業專題：上傳一張正面人像照片，或用 Webcam 拍一張，就能轉成 3D 模型；也可以先一鍵卡通化，做成卡通版的 3D 公仔。拿下 2024 年全國大專校院智慧創新競賽體感互動科技組的值得注目獎。（程式碼沒有保留）
 - <img src="https://raw.githubusercontent.com/partner0487/ntou-auction-react/main/public/img/logo.png" width="18" /> **海大拍賣平台 NTOU Auction**（[前端](https://github.com/partner0487/ntou-auction-react) / [後端](https://github.com/partner0487/ntou-auction-java)）<br>
   給海大師生用的二手交易平台，有直購和競標兩種模式。
 - <img src="https://raw.githubusercontent.com/partner0487/NTOU-credit-calculation/master/image/logo.png" width="18" /> [**海大資工 學分計算機**](https://github.com/partner0487/NTOU-credit-calculation)<br>
